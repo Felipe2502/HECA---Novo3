@@ -1,0 +1,335 @@
+* {
+    margin: 0;
+    padding: 0;
+    --primary-color1: #f0f0f0;
+    --primary-color2: #189DFF;
+    --primary-color3: #383838;
+    --primary-color4: #02376B;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('https://media.licdn.com/dms/image/v2/D4E12AQFIMyJRUPbiDQ/article-cover_image-shrink_720_1280/B4EZyVItiAJ0AI-/0/1772028623168?e=2147483647&v=beta&t=bmM37oMVybLZWz3CqRnG0-1w136OeWhLXsE4X92aQnc');
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.heca-logo {
+    max-width: 50%;
+    width: 47%;
+    position: relative;
+    left: 106%;
+    top: 19px;
+}
+
+.lista {
+    text-align: center;
+    line-height: 0.1;
+}
+
+li, a {
+    display: inline-block;
+    flex-direction: column;
+    color: var(--primary-color1);
+    padding: 0px 11px;
+    text-decoration: none;
+    font-size: 13pt;
+}
+
+.input1 {
+    position: relative;
+    left: 1064%;
+    top: -20px;
+    cursor: pointer;
+    background-color: var(--primary-color2);
+    color: var(--primary-color1);
+    max-width: 180%;
+    width: 170%;
+    border-radius: 6px;
+    height: 6vh;
+    border: none;
+}
+
+.titulo-heca {
+    color: var(--primary-color1);
+    position: relative;
+    top: 135px;
+    font-size: 41pt;
+    left: 21%;
+}
+
+.paragrafo-heca {
+    color: var(--primary-color1);
+    font-weight: bold;
+    font-size: 14pt;
+    position: relative;
+    top: 127px;
+    left: 21%;
+}
+
+.input2 {
+    background-color: var(--primary-color2);
+    color: var(--primary-color1);
+    width: 280px;
+    max-width: 290px;
+    height: 7vh;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    top: 153px;
+    left: 98%;
+}
+
+.titulo-sobrenos {
+    position: relative;
+    top: 1930px;
+    font-size: 24pt;
+    left: 52%;
+}
+
+.paragrafo-heca2 {
+    font-weight: bold;
+    position: relative;
+    top: 1926px;
+    left: 52%;
+    color: var(--primary-color3);
+    font-size: 13pt;
+}
+
+.heca-img {
+    max-width: 30%;
+    width: 26%;
+    position: relative;
+    top: 1900px;
+    left: 53%;
+}
+
+.obras-servicosimg {
+    max-width: 30%;
+    width: 24%;
+    position: relative;
+    top: 1690px;
+    left: 57%;
+}
+
+.tituloatuacao {
+    position: relative;
+    top: 1732px;
+    text-align: center;
+    color: var(--primary-color4);
+    font-size: 20pt;
+}
+
+.card-saneamento {
+    background-color: var(--primary-color4);
+    border: 1px solid #B6B6B6;
+    border-radius: 10px 10px 50px 10px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 40vh;
+    width: 200px;
+    top: 1765px;
+    position: relative;
+    left: 9%;
+    transition: 400ms all ease-in-out;
+}
+
+.card-saneamento:hover {
+    background-color: var(--primary-color2);
+}
+
+.saneamento-logo {
+    max-width: 50%;
+    width: 36%;
+    position: relative;
+    left: 29%;
+    top: -20px;
+}
+
+.titulo-saneamento {
+    font-size: 20px;
+    color: var(--primary-color1);
+    font-weight: 700;
+    line-height: 120%;
+    text-align: center;
+    position: relative;
+    top: -24px;
+}
+
+.inputinformacao {
+    background-color: var(--primary-color2);;
+    color: var(--primary-color1);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 120%;
+    border-radius: 5px;
+    padding: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+.card-obrasviarias {
+    background-color: var(--primary-color4);
+    border: 1px solid #B6B6B6;
+    border-radius: 10px 10px 50px 10px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 40vh;
+    width: 200px;
+    position: relative;
+    top: 1455px;
+    left: 29%;
+    transition: 400ms all ease-in-out;
+}
+
+.card-obrasviarias:hover {
+    background-color: var(--primary-color2);
+}
+
+.infraestrutura-logo {
+    max-width: 30%;
+    width: 29%;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 30%;
+    top: -16px;
+}
+
+.titulo-infraestrutura {
+    color: var(--primary-color1);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 120%;
+    text-align: center;
+    position: relative;
+    top: -19px;
+}
+
+.inputinformacao2 {
+    background-color: var(--primary-color2);;
+    color: var(--primary-color1);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 120%;
+    border-radius: 5px;
+    padding: 16px;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    top: 4px;
+}
+
+.card-construcaocivil {
+    background-color: var(--primary-color4);
+    border: 1px solid #B6B6B6;
+    border-radius: 10px 10px 50px 10px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 40vh;
+    width: 200px;
+    position: relative;
+    left: 49%;
+    top: 1147px;
+    transition: 400ms all ease-in-out;
+}
+
+.card-construcaocivil:hover {
+    background-color: var(--primary-color2);
+}
+
+.construcaocivil-logo {
+    max-width: 40%;
+    width: 34%;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 30%;
+    top: -26px;
+}
+
+.titulo-cv {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 120%;
+    color: var(--primary-color1);
+    position: relative;
+    top: -34px;
+}
+
+.inputinformacao3 {
+    background-color: var(--primary-color2);;
+    color: var(--primary-color1);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 120%;
+    border-radius: 5px;
+    padding: 16px;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    top: 8px;
+}
+
+.card-oleogas {
+    background-color: var(--primary-color4);
+    border: 1px solid #B6B6B6;
+    border-radius: 10px 10px 50px 10px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 40vh;
+    width: 200px;  
+    position: relative;
+    left: 69%;
+    top: 840px;
+    transition: 400 ms all ease-in-out;
+}
+
+.card-oleogas:hover {
+    background-color: var(--primary-color2);
+}
+
+.oleo-gaslogo {
+    max-width: 40%;
+    width: 34%;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 32%;
+    top: -22px;
+}
+
+.titulo-gas {
+    font-size: 20px;
+    line-height: 120%;
+    font-weight: 700;
+    color: var(--primary-color1);
+    position: relative;
+    top: -34px;
+}
+
+.inputinformacao4 {
+     background-color: var(--primary-color2);;
+    color: var(--primary-color1);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 120%;
+    border-radius: 5px;
+    padding: 16px;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    top: 8px;
+}
